@@ -12,5 +12,5 @@ dependencies:
   - name: odrl-authorization
     alias: odrlAuthorization
     repository: https://fiware.github.io/odrl-authorization/
-    version: 3.0.0
+    version: 3.0.1
     condition: odrlAuthorization.enabled
